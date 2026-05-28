@@ -1,0 +1,29 @@
+{
+  "name": "cinder-vector",
+  "purpose": "Iron Vector base packaged with the completed open-ended playbook failure-mode guards from the 2026-05-26 optimization run.",
+  "source_base": {
+    "repo": "btlabs-ai/btlabs-404-gen",
+    "local_path": "/home/mbode/projects/btlabs-404-gen/iron-vector"
+  },
+  "optimization_source": {
+    "local_path": "/home/mbode/projects/404-gen-subnet/experiments/playbook_optimization/iron_vector_open_ended_20260526",
+    "notes": "Merged completed playbook guard language only; review logs and partial candidates are not included in runtime prompts."
+  },
+  "adopted_patterns": [
+    "baseline Iron Vector Three.js construction and material rules",
+    "expanded optimized family guards for recurring prompt/render failure modes",
+    "unchanged Iron Vector local-vLLM runtime profile"
+  ],
+  "default_mode": {
+    "candidate_count": 8,
+    "candidate_temperature": 0.35,
+    "repair_passes": 2,
+    "notes": "Same runtime settings as Iron Vector; only project identity and scene-coder prompt language changed."
+  },
+  "rejected_patterns": [
+    "portfolio registration changes",
+    "Docker/runtime profile changes",
+    "partial tables-beds-storage iteration_002 candidate additions",
+    "review logs or evidence tables in runtime prompts"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "cinder-vector-playbook-pack",
+  "title": "Cinder Vector Playbook Pack",
+  "hypothesis": "Keeping Iron Vector's runtime stable while adding completed playbook failure-mode guards should improve object-family fidelity without increasing deployment risk.",
+  "changed_files": [
+    "pipeline_service/modules/scene_coder/prompts.py",
+    "lever_manifest.json",
+    "portfolio_strategy.json",
+    "setup.sh"
+  ],
+  "strategy_flags": {
+    "baseline_prompt_style": true,
+    "expanded_playbook_guards": true,
+    "iron_vector_runtime_profile": true,
+    "coder_ensemble_size": 8,
+    "coder_ensemble_temperature": 0.35,
+    "vllm_max_num_seqs": 96
+  },
+  "harness_flags": {
+    "requires_expensive_generation": true,
+    "adds_llm_calls": false,
+    "candidate_mode": "fresh-bracket",
+    "candidate_count": 8,
+    "candidate_temperature": 0.35
+  },
+  "risk_notes": [
+    "This package adopts visually reviewed, directionally positive playbook guards rather than a formally holdout-promoted profile.",
+    "The validator proxy was used selectively during optimization; manual visual comparison supplied the decisive evidence for adopted prompt language.",
+    "Runtime, Docker, model, and portfolio registration are intentionally unchanged from Iron Vector.",
+    "The partial tables-beds-storage iteration_002 candidate is intentionally excluded."
+  ]
+}
