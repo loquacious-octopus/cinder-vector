@@ -48,7 +48,7 @@ actors:
     multimodal: true
     seed: 42
     ensemble_size: 8
-    ensemble_temperature: 0.35
+    ensemble_temperature: 0.2
   patcher:
     workers: 24
     queue_size: 32
